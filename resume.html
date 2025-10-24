@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omkar Pangam - Animated Resume</title>
+  <style>
+    /* ---------- BASIC STYLES ---------- */
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: linear-gradient(120deg, #e3f2fd, #ffffff);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: #1565c0;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+      animation: slideDown 1.2s ease;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1em;
+      margin-top: 10px;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      animation: fadeUp 1.2s ease forwards;
+      opacity: 0;
+    }
+
+    section:nth-child(odd) {
+      animation-delay: 0.3s;
+    }
+
+    section:nth-child(even) {
+      animation-delay: 0.6s;
+    }
+
+    h2 {
+      color: #1565c0;
+      border-left: 4px solid #1565c0;
+      padding-left: 10px;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #e3f2fd;
+      color: #1565c0;
+      border-radius: 25px;
+      padding: 5px 12px;
+      margin: 5px;
+      font-size: 0.9em;
+      transition: transform 0.3s;
+    }
+
+    .skills span:hover {
+      transform: scale(1.1);
+      background: #bbdefb;
+    }
+
+    /* ---------- ANIMATIONS ---------- */
+    @keyframes slideDown {
+      from {
+        transform: translateY(-100%);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        transform: translateY(30px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    /* ---------- CONTACT ---------- */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0d47a1;
+      color: #fff;
+      animation: slideUp 1.2s ease;
+    }
+
+    @keyframes slideUp {
+      from {
+        transform: translateY(100%);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 600px) {
+      section {
+        margin: 20px;
+        padding: 20px;
+      }
+      header h1 {
+        font-size: 1.8em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Omkar Pangam</h1>
+    <p>Azure Cloud & IT Support Engineer | Mumbai | <a href="mailto:pangam900@gmail.com" style="color:#bbdefb;">pangam900@gmail.com</a> | 📞 8898226610</p>
+  </header>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <p>IT professional with hands-on experience in Azure cloud administration, IT support, and service desk operations. Skilled in deploying and managing Azure resources, configuring backup and disaster recovery, and optimizing costs through automation and monitoring.</p>
+  </section>
+
+  <section class="skills">
+    <h2>Key Skills</h2>
+    <span>Azure Administration</span>
+    <span>VM Management</span>
+    <span>Networking (VNet, NSG)</span>
+    <span>Backup & DR</span>
+    <span>Identity & Access (Entra ID)</span>
+    <span>ARM Templates</span>
+    <span>Automation</span>
+    <span>ServiceNow</span>
+  </section>
+
+  <section>
+    <h2>Work Experience</h2>
+    <ul>
+      <li><strong>Livlong Pvt Ltd</strong> — System Administrator & Cloud Engineer (Nov 2023 – May 2025)<br>
+    • Managed Azure VMs, networking, load balancers, VPNs, and automation to improve efficiency.<br>
+    • Experienced IT professional with expertise in Azure Cloud Administration and IT Support.<br>
+    • Deployed and managed Azure VMs, storage accounts, VNets, NSGs, NAT gateways, and resource groups.<br>
+    • Configured load balancers, VPNs, VNet peering, Bastion, and auto-scaling for secure, high-availability infrastructure.<br>
+• Implemented backup, disaster recovery (ASR), and automation (auto-shutdown/start) to improve efficiency.<br>
+• Managed RBAC roles, Entra ID, and MFA for secure identity and access control.<br>
+• Monitored and optimized resources using Azure Monitor, Alerts, Logs, and Cost Management.<br>
+• Administered Active Directory, user accounts, compliance checks, and system inventory.<br>
+• Provided end-user support, incident resolution (P1 & P2), and SLA-driven service via ServiceNow.<br>
+• Supported Global Service Desk operations at FedEx Express, ensuring high-quality customer service.<br>
+• Contributed to knowledge base articles and Continuous Service Improvement (CSI) initiatives.<br>
+• Provided technical support and troubleshooting for end-user, resolving hardware and software issue.<br>
+• Monitored system performance and resolved issue to minimize downtime and ensure optimal operation.</li>
+
+      <li><strong>RapidQube Pvt Ltd</strong> — System Administrator (Aug 2023 – Nov 2024)<br>
+      Provided end-user support, managed 300+ devices, and handled incident management via ServiceNow.<br>
+      • Supporting 300+ users of Mumbai location which includes 4 different locations across Mumbai through Remote Support as well as locally. Second level Escalation point for technical/operational issues<br>
+• Assisting the end users through the Incident and Service Request Management process within the domain. (Using ServiceNow)<br>
+• Supporting day to day operations which includes End User Support, Desktop Support, Hardware, Software, Application Support, Asset Management, VIP User Support, Escalation Handling, SLA Adheres, Site Operations, Coordination with different teams / vendors to get the issue resolve the issue at earliest.<br>
+• Escalation resolved issues to higher level support in accordance with established policies and procedures.<br>
+• Managing VC Room & providing support to VIP User’s<br>
+• Installation of Outlook and troubleshooting<br>
+• Basic troubleshooting of network related issue<br>
+• Configure the new Laptop for New employee.<br>
+• Providing remote support to other location.<br>
+• Taking user profile backup & restoring.<br>
+• Unlock and resetting the password of user account.<br>
+• Installation of project related software</li>
+
+      <li><strong>WNS Pvt Ltd</strong> — System Administrator (Aug 2021 – Jun 2022)<br>
+      Managed Active Directory, Office 365 migrations, and provided Windows support.<br>
+    • Creating Users Accounts in AD<br>
+• Managing Active Directory Users, Groups and Profiles.<br>
+• Execute, manage, create, delete and lead Office365 migrations for Microsoft external clients (small business 10-400 users).<br>
+• Troubleshoot and customize Office 365 applications including word, excel, one note, skype for business, outlook, yammer, power point and Microsoft access<br>
+• Installation and configuration of Windows server and client configuration using Active Directory Services (ADS).<br>
+• Managing users, groups, and computers in the active directory infrastructure<br>
+• Troubleshoot basic Hardware & Software problems (Installation, Troubleshooting, Infrastructure Services, Operating System, Email & Outlook, VPN, Network Security & Data Backup).<br>
+• Installation of OS Microsoft Windows (XP, Windows 7,8,8.1,10, Linux, MAC, Server2012r2).<br>
+• Basic knowledge on MacAfee products like MacAfee agent, DLP.<br>
+• Good team player with excellent communication and interpersonal skills, very good at understanding problems and resolving them.<br>
+• Taking user profile backup & restoring them as a need.<br>
+• Remotely installing, configuring, and troubleshooting Microsoft Windows networks, printers, and proprietary software.<br></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul>
+      <li>Azure Administrator Course - Attari Classes</li>
+      <li>Migration to Azure (On-Prem to Cloud)</li>
+      <li>Active Directory Migration (2012R2 → 2022)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p>B.Sc in Computer Science — V.K. Krishnan Menon College of Engineering, Mumbai (2016–2019)</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Omkar Pangam | Mumbai | <a href="www.linkedin.com/omkarpangam" style="color:#bbdefb;">LinkedIn</a></p>
+  </footer>
+</body>
+</html>
